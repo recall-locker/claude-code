@@ -1,7 +1,3 @@
-> This repository is published automatically from a private repository, one commit per release.
-> Please open an issue for bugs and requests. Pull requests can't be merged here, because the next
-> release overwrites every file.
-
 # Recall for Claude Code
 
 ## Install
@@ -11,7 +7,10 @@
 
    ```
    /plugin marketplace add recall-locker/claude-code
-   /plugin install recall@recall
+   ```
+
+   ```
+  /plugin install recall@recall
    ```
 
 3. Enter your API key when asked.
@@ -23,6 +22,9 @@
 
    ```
    /plugin marketplace update recall
+   ```
+
+   ```
    /plugin update recall@recall
    ```
 
@@ -53,3 +55,8 @@ A Recall key belongs to one organization and one person. To use Recall with anot
 - `RECALL_INCOGNITO=1 claude`: start a session incognito.
 
 With several orgs, Claude asks which one to use as the session opens, the first time you work in a repository.
+
+## Bugs and requests
+
+Please open an issue. This repository is published automatically from a private one, one commit per release, so
+pull requests can't be merged here: the next release overwrites every file.
