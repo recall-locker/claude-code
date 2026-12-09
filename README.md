@@ -5,13 +5,13 @@
 1. Get a Recall API key from a Recall owner at your organization.
 2. In Claude Code, run:
 
-   ```
-   /plugin marketplace add recall-locker/claude-code
-   ```
+```
+/plugin marketplace add recall-locker/claude-code
+```
 
-   ```
-  /plugin install recall@recall
-   ```
+```
+/plugin install recall@recall
+```
 
 3. Enter your API key when asked.
 4. Restart Claude Code.
@@ -20,13 +20,13 @@
 
 1. In Claude Code, run:
 
-   ```
-   /plugin marketplace update recall
-   ```
+```
+/plugin marketplace update recall
+```
 
-   ```
-   /plugin update recall@recall
-   ```
+```
+/plugin update recall@recall
+```
 
 2. Restart Claude Code.
 
