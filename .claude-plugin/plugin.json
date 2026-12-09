@@ -1,7 +1,7 @@
 {
   "name": "recall",
   "displayName": "Recall",
-  "version": "0.6.2",
+  "version": "0.6.3",
   "description": "Recall for Claude Code: searches the team's memory before work, saves what it learns, scores what helped, and mines each session into memory when it ends.",
   "author": {
     "name": "Toner Industries",
