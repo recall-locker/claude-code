@@ -1,0 +1,12 @@
+{
+  "name": "recall",
+  "description": "Recall: the team's shared memory, for Claude Code.",
+  "owner": { "name": "Toner Industries" },
+  "plugins": [
+    {
+      "name": "recall",
+      "description": "Searches the team's memory before work, saves and scores what it learns, and mines each session into memory when it ends.",
+      "source": "./"
+    }
+  ]
+}

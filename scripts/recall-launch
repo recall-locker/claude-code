@@ -1,0 +1,9 @@
+#!/bin/sh
+# Runs Recall's local program for the plugin's hooks.
+# It must never break a session: without Node 18 or newer it does nothing, and it exits 0, except
+# that `ask` may exit 2, which is how that background hook wakes Claude to ask which org.
+command -v node >/dev/null 2>&1 || exit 0
+node -e 'process.exit(Number(process.versions.node.split(".")[0]) >= 18 ? 0 : 1)' 2>/dev/null || exit 0
+node "$(dirname "$0")/../dist/recall.mjs" "$@"
+[ "$?" = 2 ] && [ "$1" = ask ] && exit 2
+exit 0

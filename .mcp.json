@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "recall": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/dist/recall.mjs",
+        "mcp"
+      ],
+      "env": {
+        "RECALL_API_URL": "${RECALL_API_URL:-}"
+      }
+    }
+  }
+}

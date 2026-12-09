@@ -1,0 +1,26 @@
+{
+  "name": "recall",
+  "displayName": "Recall",
+  "version": "0.6.0",
+  "description": "Recall for Claude Code: searches the team's memory before work, saves what it learns, scores what helped, and mines each session into memory when it ends.",
+  "author": {
+    "name": "Toner Industries",
+    "url": "https://github.com/recall-locker"
+  },
+  "homepage": "https://github.com/recall-locker/claude-code",
+  "repository": "https://github.com/recall-locker/claude-code",
+  "keywords": [
+    "memory",
+    "team",
+    "mcp"
+  ],
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "Recall API key",
+      "description": "Your Recall API key. Create one on the Keys tab of the Recall web app, or ask your Recall admin. Add keys for other orgs later with /recall:key.",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}
