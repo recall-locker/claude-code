@@ -7,7 +7,8 @@
         "mcp"
       ],
       "env": {
-        "RECALL_API_URL": "${RECALL_API_URL:-}"
+        "RECALL_API_URL": "${RECALL_API_URL:-}",
+        "RECALL_TIMINGS": "${RECALL_TIMINGS:-}"
       }
     }
   }
