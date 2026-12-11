@@ -51,7 +51,8 @@ A Recall key belongs to one organization and one person. To use Recall with anot
 - `/recall:key`: add an org with its key.
 - `/recall:orgs`: choose the org for this session. The choice is remembered for the repository. `/recall:orgs remove <org>` removes one.
 - `/recall:incognito`: turn Recall off for this session. `/recall:orgs` turns it back on.
-- `/recall:help`: this session's org, and the commands.
+- `/recall:feedback [feedback]`: send feedback about Recall to the people who make it. It goes with your org's name, the plugin's version and your key's email, unless you ask to send it without your email; that choice is remembered on this computer.
+- `/recall:help`: this session's org, the commands, and the plugin's version and how to update it.
 - `RECALL_INCOGNITO=1 claude`: start a session incognito.
 
 With several orgs, Claude asks which one to use as the session opens, the first time you work in a repository.

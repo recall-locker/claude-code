@@ -1,5 +1,5 @@
 ---
-description: Show this session's org and Recall's commands.
+description: Show this session's org, Recall's commands, and the plugin's version and how to update it.
 allowed-tools: Bash(node:*)
 ---
 
